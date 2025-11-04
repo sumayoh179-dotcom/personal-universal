@@ -1,0 +1,14 @@
+/* style.css */
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 2rem;
+  background: #f0f8ff;
+}
+#profile {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

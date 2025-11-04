@@ -1,0 +1,36 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Parallel Universe Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Parallel Universe Explorer</h1>
+  <label>Career:</label>
+  <select id="career">
+    <option value="astronaut">Astronaut</option>
+    <option value="chef">Chef</option>
+    <option value="hacker">Hacker</option>
+    <option value="wizard">Wizard</option>
+  </select>
+  <label>Location:</label>
+  <select id="location">
+    <option value="tokyo">Tokyo</option>
+    <option value="mars">Mars</option>
+    <option value="atlantis">Atlantis</option>
+    <option value="cybercity">Cyber City</option>
+  </select>
+  <label>Personality:</label>
+  <select id="personality">
+    <option value="bold">Bold</option>
+    <option value="mysterious">Mysterious</option>
+    <option value="joyful">Joyful</option>
+    <option value="wise">Wise</option>
+  </select>
+  <button onclick="generateProfile()">Explore</button>
+  <div id="profile"></div>
+  <script src="script.js"></script>
+</body>
+</html>
